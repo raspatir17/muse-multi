@@ -1,7 +1,12 @@
 name: Build Muse Multi APK
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: {}
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/build-apk.yml'
 
 jobs:
   build:
